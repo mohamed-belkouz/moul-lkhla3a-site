@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   openGraph: { type: 'website', locale: 'ar_MA', siteName: 'مول الخلعة', title: 'مول الخلعة — قصص رعب بالدارجة المغربية', description, url: '/', images: [{ url: '/images/banner.jpg', alt: 'مول الخلعة — قصص رعب بالدارجة المغربية' }] },
   twitter: { card: 'summary_large_image', title: 'مول الخلعة — قصص رعب بالدارجة المغربية', description, images: ['/images/banner.jpg'] },
   icons: { icon: '/images/logo.png' },
+  verification: { google: 'fjKMXeGzDvz95MPyG4b_7t3dIPZv3AhfxyPp6PxBMz8' },
 };
 
 const jsonLd = { '@context': 'https://schema.org', '@graph': [
