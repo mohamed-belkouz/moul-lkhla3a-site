@@ -7,7 +7,7 @@ export type Story = {
   fictional?: boolean; body: string[];
 };
 
-export const SITE_URL = 'https://moul-lkhla3a.vercel.app';
+export const SITE_URL = 'https://moul-lkhla3a-site.vercel.app';
 export const YOUTUBE_CHANNEL = 'https://www.youtube.com/@MoulLkhla3a';
 
 export const categories: Category[] = [
